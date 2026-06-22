@@ -1,0 +1,50 @@
+Kind,Name,Cyclomatic,CountLineCode,RatioCommentToCode
+File,"auth.c",,224,0.02
+Function,"auth_add",4,18,0.00
+Static Function,"auth_add_caratteri_validi",5,15,0.00
+Static Function,"auth_add_input_non_vuoto",3,9,0.00
+Static Function,"auth_add_input_valido",3,9,0.00
+Static Function,"auth_add_open_db",2,7,0.00
+Function,"auth_change_password",2,5,0.00
+Function,"auth_check",5,16,0.00
+Function,"auth_delete",2,5,0.00
+Function,"auth_init",3,10,0.00
+Function,"auth_rename_user",4,13,0.00
+Function,"cancella_utente",3,14,0.14
+Function,"crea_utente",3,20,0.10
+Static Function,"ct_str_eq",5,10,0.00
+Static Function,"debug_stress_test",4,13,0.00
+Function,"demo_comment_mix",1,7,0.86
+Static Function,"demo_funzione_lunga",2,7,0.00
+Function,"demo_ub",2,12,0.00
+Function,"demo_unspecified",1,6,0.00
+Function,"effettua_login",3,9,0.00
+Static Function,"esegui_operazione_demo",5,10,0.00
+Static Function,"esegui_operazione_utente",5,10,0.00
+Static Function,"esegui_scelta_menu",4,14,0.00
+Static Function,"esegui_scelta_modifica",5,9,0.00
+Static Function,"f_side",1,1,0.00
+Static Function,"find_user",5,20,0.00
+Static Function,"g_side",1,1,0.00
+Static Function,"leggi_scelta_debug",4,10,0.00
+Static Function,"leggi_scelta_menu",4,10,0.00
+Static Function,"leggi_scelta_modifica",4,10,0.20
+Function,"main",5,17,0.00
+File,"main.c",,337,0.06
+Static Function,"modifica_cambia_password",3,16,0.00
+Static Function,"modifica_debug_extra",6,14,0.00
+Static Function,"modifica_operazione_composita",5,7,0.00
+Static Function,"modifica_rinomina_utente",3,16,0.00
+Function,"modifica_utente",2,9,0.00
+Static Function,"mostra_menu",1,12,0.00
+Function,"read_line",3,10,0.00
+Static Function,"rewrite_commit_tmp_file",2,6,0.00
+Static Function,"rewrite_copy_file_fallback",5,19,0.00
+Static Function,"rewrite_copy_lines",5,25,0.00
+Static Function,"rewrite_db_skip_or_replace",4,23,0.00
+Static Function,"rewrite_emit_match",4,9,0.11
+Static Function,"stampa_errore_password",11,15,0.00
+Static Function,"stampa_errore_username",5,9,0.00
+Static Function,"trim_nl",2,4,0.00
+Static Function,"valida_nuovo_username",5,7,0.00
+Static Function,"valida_password",17,22,0.00

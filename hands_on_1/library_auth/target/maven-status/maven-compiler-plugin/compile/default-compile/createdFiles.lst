@@ -1,0 +1,5 @@
+auth\Administrator.class
+auth\AuthService.class
+auth\UserManager.class
+auth\User.class
+auth\Member.class
